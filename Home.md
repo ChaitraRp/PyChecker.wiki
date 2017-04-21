@@ -13,7 +13,7 @@ PyChecker uses a technique called _Static Analysis_. A static analysis tool will
 
 PyChecker tests the source code against style guides which are defined in the official Python style guide, [PEP8]( https://www.python.org/dev/peps/pep-0008/). PyChecker works in several different ways. First, it imports each module. The module is not further processed if there is an import error. The code for each function, class, and method is checked for possible problems.
 
-##Installing and Using PyChecker:   
+### Installing and Using PyChecker:   
 Download the zip file from [here]( https://sourceforge.net/projects/pychecker/files/)   
 Extract the zip file and run setup.py from the terminal:   
 ```python
@@ -25,7 +25,7 @@ To use PyChecker, pass the python source files you want to check on the command 
 pychecker file1.py file2.py ...
 ```
 
-###Example:   
+### Example:   
 This is a sample code named _buggy.py_   
 ```python
 import sys
@@ -67,7 +67,7 @@ buggy.py:15: Invalid arguments to (addition), got 3, expected 0
 buggy.py:18: self is not first method argument
 ```
 
-###Additional Reading:   
+### Additional Reading:   
 [1] [PyChecker](http://pychecker.sourceforge.net/) official website   
 [2] [PyLint](https://www.pylint.org/) – another project that’s in the same vein as PyChecker
 [3] [PyFlakes](https://pypi.python.org/pypi/pyflakes) – another similar project   
