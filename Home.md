@@ -13,7 +13,7 @@ PyChecker uses a technique called _Static Analysis_. A static analysis tool will
 
 PyChecker tests the source code against style guides which are defined in the official Python style guide, [PEP8]( https://www.python.org/dev/peps/pep-0008/). PyChecker works in several different ways. First, it imports each module. The module is not further processed if there is an import error. The code for each function, class, and method is checked for possible problems.
 
-###Installing and Using PyChecker:   
+##Installing and Using PyChecker:   
 Download the zip file from [here]( https://sourceforge.net/projects/pychecker/files/)   
 Extract the zip file and run setup.py from the terminal:   
 ```python
