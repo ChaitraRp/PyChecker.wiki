@@ -69,6 +69,6 @@ buggy.py:18: self is not first method argument
 
 ### Additional Reading:   
 [1] [PyChecker](http://pychecker.sourceforge.net/) official website   
-[2] [PyLint](https://www.pylint.org/) – another project that’s in the same vein as PyChecker
+[2] [PyLint](https://www.pylint.org/) – another project that’s in the same vein as PyChecker   
 [3] [PyFlakes](https://pypi.python.org/pypi/pyflakes) – another similar project   
 [4] Doug Hellman’s [review](https://doughellmann.com/blog/2008/03/01/static-code-analizers-for-python/) of Python Static Code Analyzers from the Python Magazine
